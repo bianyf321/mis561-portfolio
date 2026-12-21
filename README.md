@@ -21,7 +21,9 @@ Welcome to my Tableau portfolio for MIS 561.
 - **Consulting Firm:** SONORAN INSIGHTS
 - **Pitch Deck (PDF):** [View PDF](adobe/bian-product-pitch.pdf)
 - **Adobe Express Presentation:** [View Presentation](https://new.express.adobe.com/id/urn:aaid:sc:US:2337ace1-c883-5fdb-a1f3-6ab0a67c2fba?invite=true&accept=true&promoid=Z2G1FQKR&mv=other)
+
 **Executive Objection:** Eligibility does not guarantee actual customer conversion. Slide 6 addresses this concern by proposing a controlled six-week pilot to validate customer response before Bear Down Bank commits to a broader acquisition strategy.
+
 **AI Use:** ChatGPT (GPT-6), December 21, 2026. Used to revise slide content and structure the pitch narrative.
 
 
