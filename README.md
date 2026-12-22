@@ -17,7 +17,13 @@ Welcome to my Tableau portfolio for MIS 561.
 - **Tableau Visualization:** [View on Tableau Public](https://public.tableau.com/app/profile/yufan.bian/viz/Flex4_17979057174260/AccountPortfolioDashboard?publish=yes)
 
 ### Assignment 5
-- **Tableau Visualization:** [View on Tableau Public](https://public.tableau.com/app/profile/yufan.bian/viz/Flex4_17979057174260/AccountPortfolioDashboard?publish=yes)
+- **Tableau Visualization:** [View on Tableau Public](https://public.tableau.com/app/profile/yufan.bian/viz/DataCamp_17979322213350/1?publish=yes)
+
+### Assignment 6
+- **Tableau Visualization:** [View on Tableau Public](https://public.tableau.com/app/profile/yufan.bian/viz/DataCamp_17979322213350/1?publish=yes)
+
+### Assignment 7
+- **Tableau Visualization:** [View on Tableau Public](https://public.tableau.com/app/profile/yufan.bian/viz/DataCamp_17979322213350/1?publish=yes)
 
 ### Assignment 9 – Bear Down Bank
 - **Tableau Visualization:** [View on Tableau Public](https://public.tableau.com/app/profile/yufan.bian/viz/H9_17950525945620/1?publish=yes)
